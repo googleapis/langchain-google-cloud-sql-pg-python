@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.17.0](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/compare/v0.16.0...v0.17.0) (2026-12-04)
+
+
+### Features
+
+* **deps:** Update dependency langchain-postgres to v0.0.19 ([#441](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/issues/441)) ([d3e467b](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/commit/d3e467b1ce406856737cdf0a69c822447d7dac73))
+
+
+### Bug Fixes
+
+* Merge metadata in saver ([#450](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/issues/450)) ([29c0534](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/commit/29c0534bf9a40e952fa4840138a1f918fff44c1a))
+* Update checkpointer test ([#453](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/issues/453)) ([155c590](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/commit/155c590abca352da5e2ab225f7b2cbd48c1e81a2))
+
 ## [0.16.0](https://github.com/googleapis/langchain-google-cloud-sql-pg-python/compare/v0.15.0...v0.16.0) (2026-11-06)
 
 
